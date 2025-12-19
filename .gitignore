@@ -1,0 +1,13 @@
+# Evitar subir tus credenciales de Google
+credentials.json
+
+# Archivos de Python compilados
+*.pyc
+__pycache__/
+
+# Archivos temporales del sistema operativo
+.DS_Store       # Mac
+Thumbs.db       # Windows
+
+# Archivos de entorno (si los usas)
+.env
