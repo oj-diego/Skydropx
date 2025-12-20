@@ -1,1 +1,14 @@
+config/
 credentials.json
+*.json
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+venv/
+.venv/
+env/
+
+
+.vscode/
